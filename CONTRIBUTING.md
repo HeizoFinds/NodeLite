@@ -306,4 +306,4 @@ PR 会经过以下检查：
 
 ## 许可证
 
-贡献的代码将采用 MIT 许可证。
+上游 NodeLite 的贡献遵循 MIT 许可证。HeizoFinds 在此 fork 中的原创改动采用 MITNC-1.0。两份许可的适用范围见 [LICENSE](LICENSE)。

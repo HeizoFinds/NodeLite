@@ -204,3 +204,7 @@ node scripts/benchmark-index-dom.mjs --nodes 1000
 Releases are tag-driven. Pushing a semantic version tag builds Linux Server / Agent binaries, macOS Agent binaries, install scripts, `SHA256SUMS.txt`, and creates a GitHub Release.
 
 Release Agent binaries report their tag version to the dashboard, making online node versions easy to verify.
+
+## License
+
+Original changes by HeizoFinds in this fork use MITNC-1.0 (MIT + NO CLAUDE). [Upstream NodeLite](https://github.com/XiNian-dada/NodeLite) retains its MIT license. See [LICENSE](LICENSE) for both texts.

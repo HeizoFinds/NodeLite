@@ -21,6 +21,11 @@ allow = [
 ]
 confidence-threshold = 0.8
 
+# The fork-specific license applies only to the modified server crate.
+[[licenses.exceptions]]
+name = "nodelite-server"
+allow = ["LicenseRef-MITNC-1.0"]
+
 [bans]
 multiple-versions = "warn"
 wildcards = "allow"
